@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ho'oponopono Harmonia · Uma limpeza por dia, todos os dias do ano</title>
+<meta name="description" content="Programa diário de ho'oponopono. Uma limpeza por dia, durante um ano inteiro, em 13 áreas da vida. Comece com 3 práticas gratuitas.">
+<meta name="theme-color" content="#1a1033">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.ico">
+<meta property="og:title" content="Ho'oponopono Harmonia">
+<meta property="og:description" content="Uma limpeza por dia, todos os dias do ano. Comece com 3 práticas gratuitas.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1a1033; --bg2:#241845; --card:#2c1d52;
+  --gold:#e4b268; --gold-soft:#f0cf9a; --gold-dim:#8a6c3e;
+  --text:#f3ecff; --dim:#b4a9dc; --line:rgba(228,178,104,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif; font-weight:300; line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.18}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:62px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+section:last-of-type{border:none}
+
+/* hero */
+.hero{
+  background:radial-gradient(ellipse at 50% -10%, #4e2f8e 0%, #2a1550 45%, var(--bg) 100%);
+  text-align:center;padding:56px 0 64px;border-bottom:1px solid var(--line);
+}
+.flor{width:78px;height:78px;margin:0 auto 14px;display:block}
+.marca{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:var(--gold-soft);letter-spacing:.02em}
+.rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);margin:18px auto}
+.hero h1{font-size:clamp(2.1rem,7vw,3.1rem);color:#fff;margin-bottom:16px}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p{color:var(--dim);font-size:1.06rem;max-width:520px;margin:0 auto}
+
+.btn{
+  display:inline-block;background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+  color:#3a2408;text-decoration:none;padding:16px 34px;border-radius:999px;
+  font-weight:500;font-size:1.02rem;margin-top:26px;
+}
+.btn-2{display:inline-block;border:1px solid var(--line);color:var(--gold-soft);text-decoration:none;
+  padding:15px 32px;border-radius:999px;margin-top:12px}
+.sob{display:block;color:var(--dim);font-size:.86rem;margin-top:12px}
+
+h2{font-size:1.95rem;color:#fff;margin-bottom:18px}
+p+p{margin-top:14px}
+.dim{color:var(--dim)}
+
+/* tres partes */
+.parte{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:14px}
+.parte b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--gold-soft);font-weight:400;margin-bottom:4px}
+.parte span{color:var(--dim);font-size:.97rem}
+
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.areas span{border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:7px 15px;font-size:.88rem}
+
+/* precos */
+.planos{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
+.plano{flex:1;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;text-align:center}
+.plano.dest{border-color:var(--gold);box-shadow:0 0 0 1px rgba(228,178,104,.25)}
+.plano h3{font-size:1.3rem;color:var(--gold-soft);margin-bottom:10px}
+.valor{font-family:'Cormorant Garamond',serif;font-size:2.7rem;color:#fff;line-height:1}
+.valor small{font-size:1rem;color:var(--dim);font-family:'DM Sans',sans-serif}
+.plano .obs{color:var(--dim);font-size:.9rem;margin-top:8px;min-height:44px}
+.selo{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:4px 13px;font-size:.78rem;margin-bottom:10px}
+
+/* garantia */
+.garantia{background:linear-gradient(160deg,#2f1f59,#241845);border:1px solid var(--line);border-radius:20px;padding:28px 26px;text-align:center}
+.garantia h3{font-size:1.5rem;color:var(--gold-soft);margin-bottom:10px}
+
+/* faq */
+details{border-bottom:1px solid rgba(255,255,255,.08);padding:16px 0}
+summary{cursor:pointer;color:#fff;font-size:1.03rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:'+';color:var(--gold);margin-right:11px}
+details[open] summary:before{content:'–'}
+details p{color:var(--dim);font-size:.96rem;margin-top:10px;padding-left:24px}
+
+footer{text-align:center;padding:40px 22px 60px;color:var(--dim)}
+footer .leg{font-size:.76rem;opacity:.62;max-width:600px;margin:18px auto 0;line-height:1.6}
+a{color:var(--gold-soft)}
+.centro{text-align:center}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="flor" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+      <g stroke="#e4b268" stroke-width="1.8" fill="rgba(228,178,104,.12)">
+        <ellipse cx="50" cy="26" rx="13" ry="22"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(288 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="6" fill="#e4b268" opacity=".85"/>
+    </svg>
+    <div class="marca">Ho'oponopono Harmonia</div>
+    <div class="rule"></div>
+    <h1>Uma limpeza por dia,<br><em>todos os dias do ano</em></h1>
+    <p>A maior parte do que trava a sua vida não está no presente. Está em memórias e crenças antigas que você repete sem perceber.</p>
+    <a class="btn" href="#planos">Começar hoje</a>
+    <span class="sob">7 dias de garantia. O acesso chega por e-mail.</span>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Repetir as quatro frases não basta</h2>
+    <p class="dim">Sinto muito. Me perdoe. Eu te amo. Sou grato(a). Quase todo mundo já ouviu falar delas, e muita gente repete por meses sem sentir diferença nenhuma.</p>
+    <p class="dim">O que falta quase sempre é direção. Frase repetida no ar é varrer o vento. A limpeza acontece quando as palavras vão até uma memória específica, aquela que ainda manda na sua vida sem você perceber.</p>
+    <p class="dim">É isso que este programa faz por você, um dia de cada vez, durante um ano inteiro.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como é o seu dia</h2>
+    <p class="dim">Todos os dias, à meia-noite e um minuto, uma nova limpeza aparece para você. São cerca de dez minutos, em três partes:</p>
+
+    <div class="parte"><b>A memória</b><span>Mostra com clareza a crença que está sendo limpa naquele dia, e faz a pergunta que leva você até a sua própria lembrança.</span></div>
+    <div class="parte"><b>A prática</b><span>Conduz as quatro frases aplicadas àquele tema específico, com direção, e não no vazio.</span></div>
+    <div class="parte"><b>O novo</b><span>Uma frase curta de fortalecimento, para firmar o que foi transformado.</span></div>
+
+    <p class="dim" style="margin-top:22px">Não tem tarefa, não tem nada para marcar, não tem como atrasar. Basta abrir e fazer.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que o ano inteiro cobre</h2>
+    <p class="dim">São 365 práticas diferentes, passando por treze áreas da vida, em quatro ciclos cada vez mais profundos: A Superfície, As Raízes, As Relações e A Transformação.</p>
+    <div class="areas">
+      <span>Prosperidade e dinheiro</span><span>Relacionamento amoroso</span><span>Família e ancestralidade</span>
+      <span>Saúde e corpo</span><span>Trabalho e propósito</span><span>Autoestima</span>
+      <span>Comunicação e conflitos</span><span>Perdão e mágoas</span><span>Medos e ansiedade</span>
+      <span>Hábitos e vícios</span><span>Gratidão e felicidade</span><span>Encerramento de ciclos</span>
+      <span>Espiritualidade</span>
+    </div>
+    <p class="dim" style="margin-top:22px">A jornada não se repete. Ela se aprofunda.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Onde você pratica</h2>
+    <p class="dim">Num aplicativo próprio, que abre direto no navegador do celular ou do computador. Se quiser, você o instala na tela inicial com um toque, sem passar por loja de aplicativos, e ele abre em tela cheia como qualquer outro app.</p>
+    <p class="dim">A prática do dia já está lá quando você abre. Nada para procurar.</p>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="wrap">
+    <h2>Planos</h2>
+    <div class="planos">
+      <div class="plano">
+        <h3>Mensal</h3>
+        <div class="valor">R$ 19,90<small> /mês</small></div>
+        <div class="obs">Menos de R$ 0,70 por dia. Cancele quando quiser.</div>
+        <a class="btn-2" href="https://pay.hotmart.com/E108935576P">Assinar o mensal</a>
+      </div>
+      <div class="plano dest">
+        <span class="selo">Economia de R$ 41</span>
+        <h3>Anual</h3>
+        <div class="valor">R$ 197<small> /ano</small></div>
+        <div class="obs">Ou 3x de R$ 70,30. Doze meses do mensal sairiam R$ 238,80.</div>
+        <a class="btn" style="margin-top:14px" href="https://pay.hotmart.com/E108935576P?off=oaqlqawe">Assinar o anual</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="garantia">
+      <h3>7 dias de garantia</h3>
+      <p class="dim">Entre, use, faça as limpezas. Se nos primeiros 7 dias você achar que não é para você, peça o reembolso e devolvemos tudo, sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas</h2>
+
+    <details><summary>Preciso saber alguma coisa de ho'oponopono para começar?</summary>
+      <p>Não. Cada dia explica o que está sendo limpo e conduz a prática do começo ao fim. Quem já pratica encontra profundidade, quem está chegando agora encontra orientação clara.</p></details>
+
+    <details><summary>Quanto tempo leva por dia?</summary>
+      <p>Cerca de dez minutos. Pode ser pela manhã, antes de dormir, ou no horário que couber na sua rotina.</p></details>
+
+    <details><summary>Preciso instalar algum aplicativo?</summary>
+      <p>Não. Funciona no navegador do celular, do tablet ou do computador. Se quiser, dá para adicionar à tela inicial com um toque e usar como um app.</p></details>
+
+    <details><summary>E se eu perder um dia?</summary>
+      <p>Nada acontece. Não existe sequência para manter nem nada para marcar. No dia seguinte você abre e faz a limpeza daquele dia.</p></details>
+
+    <details><summary>Quando começo, começo pelo dia 1?</summary>
+      <p>Você entra no dia do ano em que estamos. O programa é contínuo, não tem início nem fim fixos, e cada limpeza se sustenta sozinha.</p></details>
+
+    <details><summary>Isso substitui terapia ou tratamento médico?</summary>
+      <p>Não, e não se propõe a isso. É uma prática de autoconhecimento e desenvolvimento pessoal, que convive bem com acompanhamento profissional, mas não toma o lugar dele.</p></details>
+
+    <details><summary>Como cancelo a assinatura?</summary>
+      <p>Pela própria Hotmart, em qualquer momento, sem precisar falar com ninguém. O acesso segue até o fim do período já pago.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="marca">Ho'oponopono Harmonia</div>
+  <p class="dim" style="margin-top:10px">
+    <a href="https://instagram.com/hooponopono.harmonia">@hooponopono.harmonia</a>
+  </p>
+  <p class="leg">
+    Programa de autoconhecimento e desenvolvimento pessoal, inspirado na prática havaiana do ho'oponopono conforme sistematizada por Morrnah Nalamaku Simeona. Não constitui tratamento médico ou psicológico, não substitui acompanhamento profissional e não promete resultados financeiros.
+  </p>
+</footer>
+
+</body>
+</html>
