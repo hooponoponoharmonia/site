@@ -4,26 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ho'oponopono Harmonia · Uma limpeza por dia, todos os dias do ano</title>
-<meta name="description" content="Programa diário de ho'oponopono. Uma limpeza por dia, durante um ano inteiro, em 13 áreas da vida. A partir de R$ 19,90 por mês, com 7 dias de garantia.">
+<meta name="description" content="Programa diário de ho'oponopono. Uma limpeza por dia, durante um ano inteiro, em 13 áreas da vida. Comece com 3 práticas gratuitas.">
 <meta name="theme-color" content="#1a1033">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="favicon.ico">
 <meta property="og:title" content="Ho'oponopono Harmonia">
-<meta property="og:description" content="Uma limpeza por dia, todos os dias do ano. A partir de R$ 19,90 por mês, com 7 dias de garantia.">
+<meta property="og:description" content="Uma limpeza por dia, todos os dias do ano. Comece com 3 práticas gratuitas, sem cartão.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hooponoponoharmonia.com.br/">
 <meta property="og:image" content="https://hooponoponoharmonia.com.br/lago.webp">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#1a1033; --bg2:#241845; --card:#2c1d52;
   --gold:#e4b268; --gold-soft:#f0cf9a; --gold-dim:#8a6c3e;
-  --text:#f3ecff; --dim:#b4a9dc; --line:rgba(228,178,104,.22);
+  --text:#f3ecff; --dim:#cdc5e8; --line:rgba(228,178,104,.22);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{
   background:var(--bg); color:var(--text);
-  font-family:'DM Sans',system-ui,sans-serif; font-weight:300; line-height:1.7;
+  font-family:'DM Sans',system-ui,sans-serif; font-weight:400; line-height:1.72;
+  font-size:17px;
   -webkit-font-smoothing:antialiased;
 }
 h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.18}
@@ -35,6 +36,7 @@ section.alt{background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
 /* faixas de imagem entre as secoes */
 .faixa{--cima:var(--bg2);--baixo:var(--bg);position:relative;height:clamp(170px,30vw,300px);overflow:hidden;background:var(--bg2)}
 .faixa.inv{--cima:var(--bg);--baixo:var(--bg2)}
+.faixa.igual{--cima:var(--bg);--baixo:var(--bg)}
 .faixa img{width:100%;height:100%;object-fit:cover;display:block}
 .faixa:after{
   content:'';position:absolute;inset:0;pointer-events:none;
@@ -52,7 +54,7 @@ section.alt{background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
 .rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);margin:18px auto}
 .hero h1{font-size:clamp(2.1rem,7vw,3.1rem);color:#fff;margin-bottom:16px}
 .hero h1 em{font-style:italic;color:var(--gold-soft)}
-.hero p{color:var(--dim);font-size:1.06rem;max-width:520px;margin:0 auto}
+.hero p{color:var(--dim);font-size:1.08rem;max-width:520px;margin:0 auto}
 
 .btn{
   display:inline-block;background:linear-gradient(180deg,var(--gold-soft),var(--gold));
@@ -62,6 +64,8 @@ section.alt{background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
 .btn-2{display:inline-block;border:1px solid var(--line);color:var(--gold-soft);text-decoration:none;
   padding:15px 32px;border-radius:999px;margin-top:12px}
 .sob{display:block;color:var(--dim);font-size:.86rem;margin-top:12px}
+.duplo{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+.duplo .btn,.duplo .btn-2{margin-top:26px}
 
 h2{font-size:1.95rem;color:#fff;margin-bottom:18px}
 p+p{margin-top:14px}
@@ -83,8 +87,12 @@ p+p{margin-top:14px}
 .plano h3{font-size:1.3rem;color:var(--gold-soft);margin-bottom:10px}
 .valor{font-family:'Cormorant Garamond',serif;font-size:2.7rem;color:#fff;line-height:1}
 .valor small{font-size:1rem;color:var(--dim);font-family:'DM Sans',sans-serif}
-.plano .obs{color:var(--dim);font-size:.9rem;margin-top:8px;min-height:44px}
+.plano .obs{color:var(--dim);font-size:.94rem;margin-top:8px;min-height:44px}
 .selo{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:4px 13px;font-size:.78rem;margin-bottom:10px}
+
+/* chamada no meio do caminho */
+.cta-linha{text-align:center;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.08)}
+.cta-linha p{color:var(--dim);font-size:1rem;margin-bottom:4px}
 
 /* 21 dias */
 .capa21{width:100%;height:auto;border-radius:20px;display:block;border:1px solid var(--line);margin-bottom:26px}
@@ -99,6 +107,19 @@ p+p{margin-top:14px}
 .preco21 .valor{font-family:'Cormorant Garamond',serif;font-size:2.9rem;color:#fff;line-height:1}
 .preco21 .obs{color:var(--dim);font-size:.92rem;margin-top:8px}
 
+/* cadastro gratuito */
+.form{max-width:430px;margin:26px auto 0;text-align:left}
+.form label{display:block;color:var(--dim);font-size:.88rem;margin:14px 0 6px}
+.form input{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:1rem}
+.form input:focus{outline:none;border-color:var(--gold)}
+.form .btn{width:100%;text-align:center;border:none;cursor:pointer;font-family:'DM Sans',sans-serif}
+.form .btn[disabled]{opacity:.55;cursor:default}
+.oculto{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.recado{margin-top:16px;font-size:.93rem;line-height:1.6;min-height:1.2em}
+.recado.ok{color:var(--gold-soft)}
+.recado.erro{color:#f0a9a9}
+
 /* garantia */
 .garantia{background:linear-gradient(160deg,#2f1f59,#241845);border:1px solid var(--line);border-radius:20px;padding:28px 26px;text-align:center}
 .garantia h3{font-size:1.5rem;color:var(--gold-soft);margin-bottom:10px}
@@ -109,9 +130,9 @@ summary{cursor:pointer;color:#fff;font-size:1.03rem;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:before{content:'+';color:var(--gold);margin-right:11px}
 details[open] summary:before{content:'–'}
-details p{color:var(--dim);font-size:.96rem;margin-top:10px;padding-left:24px}
+details p{color:var(--dim);font-size:1rem;margin-top:10px;padding-left:24px}
 
-footer{text-align:center;padding:40px 22px 60px;color:var(--dim);background:var(--bg2)}
+footer{text-align:center;padding:40px 22px 60px;color:var(--dim)}
 footer .leg{font-size:.76rem;opacity:.62;max-width:600px;margin:18px auto 0;line-height:1.6}
 a{color:var(--gold-soft)}
 .centro{text-align:center}
@@ -135,12 +156,15 @@ a{color:var(--gold-soft)}
     <div class="rule"></div>
     <h1>Uma limpeza por dia,<br><em>todos os dias do ano</em></h1>
     <p>A maior parte do que trava a sua vida não está no presente. Está em memórias e crenças antigas que você repete sem perceber.</p>
-    <a class="btn" href="#planos">Começar hoje</a>
-    <span class="sob">7 dias de garantia. O acesso chega por e-mail.</span>
+    <div class="duplo">
+      <a class="btn" href="#planos">Começar hoje</a>
+      <a class="btn-2" href="#metodo">Entender o método</a>
+    </div>
+    <span class="sob">7 dias para testar. Se não for para você, devolvemos o valor.</span>
   </div>
 </header>
 
-<section>
+<section id="metodo">
   <div class="wrap">
     <h2>Repetir as quatro frases não basta</h2>
     <p class="dim">Sinto muito. Me perdoe. Eu te amo. Sou grato(a). Quase todo mundo já ouviu falar delas, e muita gente repete por meses sem sentir diferença nenhuma.</p>
@@ -159,6 +183,11 @@ a{color:var(--gold-soft)}
     <div class="parte"><b>O novo</b><span>Uma frase curta de fortalecimento, para firmar o que foi transformado.</span></div>
 
     <p class="dim" style="margin-top:22px">Não tem tarefa, não tem nada para marcar, não tem como atrasar. Basta abrir e fazer.</p>
+
+    <div class="cta-linha">
+      <p>A partir de R$ 19,90 por mês, com 7 dias para desistir.</p>
+      <a class="btn" href="#planos">Ver os planos</a>
+    </div>
   </div>
 </section>
 
@@ -184,6 +213,10 @@ a{color:var(--gold-soft)}
     <h2>Onde você pratica</h2>
     <p class="dim">Num aplicativo próprio, que abre direto no navegador do celular ou do computador. Se quiser, você o instala na tela inicial com um toque, sem passar por loja de aplicativos, e ele abre em tela cheia como qualquer outro app.</p>
     <p class="dim">A prática do dia já está lá quando você abre. Nada para procurar.</p>
+
+    <div class="cta-linha">
+      <a class="btn" href="#planos">Começar hoje</a>
+    </div>
   </div>
 </section>
 
@@ -213,9 +246,10 @@ a{color:var(--gold-soft)}
 
 <section class="alt">
   <div class="wrap">
-    <img class="capa21" src="21dias.webp" alt="21 Dias de Prosperidade" loading="lazy" width="1200" height="655">
-    <span class="selo-prod">Programa completo</span>
-    <h2>21 Dias de Prosperidade</h2>
+    <img class="capa21" src="21dias.webp" alt="Dinheiro em Harmonia" loading="lazy" width="1200" height="655">
+    <span class="selo-prod">Jornada de 21 dias</span>
+    <h2>Dinheiro em Harmonia</h2>
+    <p class="dim" style="font-size:1.12rem;color:var(--gold-soft);margin-bottom:16px">21 dias para uma nova relação com o dinheiro.</p>
     <p class="dim">A sua relação com o dinheiro não começou com você. Ela foi formada em frases que você ouviu em casa, em cenas que viu sem entender, em períodos de aperto que ninguém explicou para a criança que você era.</p>
     <p class="dim">Essas memórias continuam ativas. Elas aparecem na hora de cobrar pelo seu trabalho, de olhar o extrato, de aceitar algo bom, de pedir mais. Durante três semanas, uma por dia, o programa limpa essas memórias com a prática do Ho'oponopono.</p>
 
@@ -230,8 +264,8 @@ a{color:var(--gold-soft)}
 
     <div class="preco21">
       <div class="valor">R$ 37</div>
-      <div class="obs">Pagamento único, ou em até 4x no cartão. Acesso por 12 meses, com 7 dias de garantia.</div>
-      <a class="btn" style="margin-top:16px" href="https://pay.hotmart.com/C109074779H">Quero o 21 Dias</a>
+      <div class="obs">Pagamento único, ou em até 4x no cartão. Acesso por 12 meses, com 7 dias para desistir.</div>
+      <a class="btn" style="margin-top:16px" href="https://pay.hotmart.com/C109074779H">Quero o Dinheiro em Harmonia</a>
     </div>
   </div>
 </section>
@@ -239,15 +273,16 @@ a{color:var(--gold-soft)}
 <section>
   <div class="wrap">
     <div class="garantia">
-      <h3>7 dias de garantia</h3>
-      <p class="dim">Entre, use, faça as limpezas. Se nos primeiros 7 dias você achar que não é para você, peça o reembolso e devolvemos tudo, sem perguntas.</p>
+      <h3>7 dias para desistir</h3>
+      <p class="dim">Entre, use, faça as limpezas. Se nos primeiros 7 dias você achar que não é para você, peça o reembolso pela própria Hotmart, num formulário, sem precisar falar com ninguém. Devolvemos tudo, sem perguntas.</p>
+      <p class="dim" style="margin-top:12px;font-size:.92rem">Na assinatura do 365, a garantia vale para a primeira cobrança. Depois dela, você cancela quando quiser e o acesso segue até o fim do mês já pago.</p>
     </div>
   </div>
 </section>
 
-<div class="faixa inv"><img src="lago.webp" alt="" loading="lazy" width="1200" height="675"></div>
+<div class="faixa igual"><img src="lago.webp" alt="" loading="lazy" width="1200" height="675"></div>
 
-<section class="alt">
+<section>
   <div class="wrap">
     <h2>Perguntas</h2>
 
@@ -264,12 +299,12 @@ a{color:var(--gold-soft)}
       <p>Nada acontece. Não existe sequência para manter nem nada para marcar. No dia seguinte você abre e faz a limpeza daquele dia.</p></details>
 
     <details><summary>No 365, quando começo, começo pelo dia 1?</summary>
-      <p>Você entra no dia do ano em que estamos. O programa é contínuo, não tem início nem fim fixos, e cada limpeza se sustenta sozinha. Já o 21 Dias começa no dia 1 e segue na sua velocidade.</p></details>
+      <p>Você entra no dia do ano em que estamos. O programa é contínuo, não tem início nem fim fixos, e cada limpeza se sustenta sozinha. Já o Dinheiro em Harmonia começa no dia 1 e segue na sua velocidade.</p></details>
 
-    <details><summary>Por quanto tempo tenho acesso ao 21 Dias?</summary>
+    <details><summary>Por quanto tempo tenho acesso ao Dinheiro em Harmonia?</summary>
       <p>Doze meses a partir da compra. É pagamento único, não existe renovação nem cobrança automática depois. Dentro desse período você pode refazer o programa quantas vezes quiser, e as seis limpezas especiais ficam disponíveis o tempo todo.</p></details>
 
-    <details><summary>Preciso fazer um dia por dia no 21 Dias?</summary>
+    <details><summary>Preciso fazer um dia por dia no Dinheiro em Harmonia?</summary>
       <p>É o ritmo sugerido, porque cada prática precisa de um tempo para assentar. Mas não existe trava: se você parar e voltar depois de uma semana, continua de onde estava.</p></details>
 
     <details><summary>Posso ter os dois programas ao mesmo tempo?</summary>
@@ -279,7 +314,15 @@ a{color:var(--gold-soft)}
       <p>Não, e não se propõe a isso. É uma prática de autoconhecimento e desenvolvimento pessoal, que convive bem com acompanhamento profissional, mas não toma o lugar dele.</p></details>
 
     <details><summary>Como cancelo a assinatura do 365?</summary>
-      <p>Pela própria Hotmart, em qualquer momento, sem precisar falar com ninguém. O acesso segue até o fim do período já pago. O 21 Dias não precisa de cancelamento, porque não é assinatura.</p></details>
+      <p>Pela própria Hotmart, em qualquer momento, sem precisar falar com ninguém. O acesso segue até o fim do período já pago, e não há nova cobrança. O Dinheiro em Harmonia não precisa de cancelamento, porque não é assinatura.</p></details>
+
+    <details><summary>E se eu me arrepender depois de comprar?</summary>
+      <p>Você tem 7 dias para pedir o reembolso, pela própria Hotmart, preenchendo um formulário. Devolvemos o valor integral. No caso da assinatura, esse prazo vale para a primeira cobrança; depois dela o caminho é o cancelamento.</p></details>
+
+    <div class="cta-linha">
+      <p>Ficou alguma dúvida de fora? Escreva para contato@hooponoponoharmonia.com.br</p>
+      <a class="btn" href="#planos">Ver os planos</a>
+    </div>
   </div>
 </section>
 
@@ -292,6 +335,7 @@ a{color:var(--gold-soft)}
     Programa de autoconhecimento e desenvolvimento pessoal, inspirado na prática havaiana do ho'oponopono conforme sistematizada por Morrnah Nalamaku Simeona. Não constitui tratamento médico ou psicológico, não substitui acompanhamento profissional e não promete resultados financeiros.
   </p>
 </footer>
+
 
 </body>
 </html>
