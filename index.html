@@ -11,6 +11,8 @@
 <meta property="og:title" content="Ho'oponopono Harmonia">
 <meta property="og:description" content="Uma limpeza por dia, todos os dias do ano. Comece com 3 práticas gratuitas.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://hooponoponoharmonia.com.br/">
+<meta property="og:image" content="https://hooponoponoharmonia.com.br/lago.webp">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -28,6 +30,15 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.18
 .wrap{max-width:720px;margin:0 auto;padding:0 22px}
 section{padding:62px 0;border-bottom:1px solid rgba(255,255,255,.06)}
 section:last-of-type{border:none}
+section:nth-of-type(even){background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
+
+/* faixas de imagem entre as secoes */
+.faixa{position:relative;height:clamp(170px,30vw,300px);overflow:hidden;background:var(--bg2)}
+.faixa img{width:100%;height:100%;object-fit:cover;display:block}
+.faixa:after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,var(--bg2) 0%,rgba(36,24,69,0) 32%,rgba(26,16,51,0) 64%,var(--bg) 100%);
+}
 
 /* hero */
 .hero{
@@ -136,6 +147,8 @@ a{color:var(--gold-soft)}
   </div>
 </section>
 
+<div class="faixa"><img src="flor.webp" alt="" loading="lazy" width="1200" height="675"></div>
+
 <section>
   <div class="wrap">
     <h2>O que o ano inteiro cobre</h2>
@@ -158,6 +171,8 @@ a{color:var(--gold-soft)}
     <p class="dim">A prática do dia já está lá quando você abre. Nada para procurar.</p>
   </div>
 </section>
+
+<div class="faixa"><img src="caminho.webp" alt="" loading="lazy" width="1200" height="675"></div>
 
 <section id="planos">
   <div class="wrap">
@@ -188,6 +203,8 @@ a{color:var(--gold-soft)}
     </div>
   </div>
 </section>
+
+<div class="faixa"><img src="lago.webp" alt="" loading="lazy" width="1200" height="675"></div>
 
 <section>
   <div class="wrap">
