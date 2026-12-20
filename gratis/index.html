@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3 Dias de Limpeza · Ho'oponopono Harmonia</title>
+<meta name="description" content="Três práticas completas de ho'oponopono, gratuitas, sem cartão. O acesso chega por e-mail.">
+<meta name="theme-color" content="#1a1033">
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.ico">
+<meta property="og:title" content="3 Dias de Limpeza · Ho'oponopono Harmonia">
+<meta property="og:description" content="Três práticas completas de ho'oponopono, gratuitas, sem cartão.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hooponoponoharmonia.com.br/gratis/">
+<meta property="og:image" content="https://hooponoponoharmonia.com.br/flor.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1a1033; --bg2:#241845; --card:#2c1d52;
+  --gold:#e4b268; --gold-soft:#f0cf9a; --gold-dim:#8a6c3e;
+  --text:#f3ecff; --dim:#cdc5e8; --line:rgba(228,178,104,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif; font-weight:400; line-height:1.72;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.18}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:62px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+section:last-of-type{border:none}
+section.alt{background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
+
+/* faixas de imagem entre as secoes */
+.faixa{--cima:var(--bg2);--baixo:var(--bg);position:relative;height:clamp(170px,30vw,300px);overflow:hidden;background:var(--bg2)}
+.faixa.inv{--cima:var(--bg);--baixo:var(--bg2)}
+.faixa.igual{--cima:var(--bg);--baixo:var(--bg)}
+.faixa img{width:100%;height:100%;object-fit:cover;display:block}
+.faixa:after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,var(--cima),transparent 34%),
+             linear-gradient(0deg,var(--baixo),transparent 36%);
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(ellipse at 50% -10%, #4e2f8e 0%, #2a1550 45%, var(--bg) 100%);
+  text-align:center;padding:56px 0 64px;border-bottom:1px solid var(--line);
+}
+.flor{width:78px;height:78px;margin:0 auto 14px;display:block}
+.marca{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:var(--gold-soft);letter-spacing:.02em}
+.rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);margin:18px auto}
+.hero h1{font-size:clamp(2.1rem,7vw,3.1rem);color:#fff;margin-bottom:16px}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p{color:var(--dim);font-size:1.08rem;max-width:520px;margin:0 auto}
+
+.btn{
+  display:inline-block;background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+  color:#3a2408;text-decoration:none;padding:16px 34px;border-radius:999px;
+  font-weight:500;font-size:1.02rem;margin-top:26px;
+}
+.btn-2{display:inline-block;border:1px solid var(--line);color:var(--gold-soft);text-decoration:none;
+  padding:15px 32px;border-radius:999px;margin-top:12px}
+.sob{display:block;color:var(--dim);font-size:.86rem;margin-top:12px}
+.duplo{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+.duplo .btn,.duplo .btn-2{margin-top:26px}
+
+h2{font-size:1.95rem;color:#fff;margin-bottom:18px}
+p+p{margin-top:14px}
+.dim{color:var(--dim)}
+
+/* tres partes */
+.parte{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:14px}
+.parte b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--gold-soft);font-weight:400;margin-bottom:4px}
+.parte span{color:var(--dim);font-size:.97rem}
+
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.areas span{border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:7px 15px;font-size:.88rem}
+
+/* precos */
+.planos{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
+.plano{flex:1;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;text-align:center}
+.plano.dest{border-color:var(--gold);box-shadow:0 0 0 1px rgba(228,178,104,.25)}
+.plano h3{font-size:1.3rem;color:var(--gold-soft);margin-bottom:10px}
+.valor{font-family:'Cormorant Garamond',serif;font-size:2.7rem;color:#fff;line-height:1}
+.valor small{font-size:1rem;color:var(--dim);font-family:'DM Sans',sans-serif}
+.plano .obs{color:var(--dim);font-size:.94rem;margin-top:8px;min-height:44px}
+.selo{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:4px 13px;font-size:.78rem;margin-bottom:10px}
+
+/* chamada no meio do caminho */
+.cta-linha{text-align:center;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.08)}
+.cta-linha p{color:var(--dim);font-size:1rem;margin-bottom:4px}
+
+/* 21 dias */
+.capa21{width:100%;height:auto;border-radius:20px;display:block;border:1px solid var(--line);margin-bottom:26px}
+.selo-prod{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:5px 15px;font-size:.8rem;margin-bottom:12px;letter-spacing:.04em;text-transform:uppercase}
+.itens{list-style:none;margin:24px 0 0;display:grid;gap:11px}
+.itens li{position:relative;padding-left:30px;color:var(--dim);font-size:.99rem}
+.itens li:before{content:'';position:absolute;left:4px;top:.62em;width:9px;height:9px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(228,178,104,.14)}
+.itens li b{color:var(--text);font-weight:400}
+.preco21{margin-top:28px;background:var(--card);border:1px solid var(--gold);box-shadow:0 0 0 1px rgba(228,178,104,.22);
+  border-radius:20px;padding:26px 24px;text-align:center}
+.preco21 .valor{font-family:'Cormorant Garamond',serif;font-size:2.9rem;color:#fff;line-height:1}
+.preco21 .obs{color:var(--dim);font-size:.92rem;margin-top:8px}
+
+/* cadastro gratuito */
+.form{max-width:430px;margin:26px auto 0;text-align:left}
+.form label{display:block;color:var(--dim);font-size:.88rem;margin:14px 0 6px}
+.form input{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:1rem}
+.form input:focus{outline:none;border-color:var(--gold)}
+.form .btn{width:100%;text-align:center;border:none;cursor:pointer;font-family:'DM Sans',sans-serif}
+.form .btn[disabled]{opacity:.55;cursor:default}
+.oculto{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.recado{margin-top:16px;font-size:.93rem;line-height:1.6;min-height:1.2em}
+.recado.ok{color:var(--gold-soft)}
+.recado.erro{color:#f0a9a9}
+
+/* garantia */
+.garantia{background:linear-gradient(160deg,#2f1f59,#241845);border:1px solid var(--line);border-radius:20px;padding:28px 26px;text-align:center}
+.garantia h3{font-size:1.5rem;color:var(--gold-soft);margin-bottom:10px}
+
+/* faq */
+details{border-bottom:1px solid rgba(255,255,255,.08);padding:16px 0}
+summary{cursor:pointer;color:#fff;font-size:1.03rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:'+';color:var(--gold);margin-right:11px}
+details[open] summary:before{content:'–'}
+details p{color:var(--dim);font-size:1rem;margin-top:10px;padding-left:24px}
+
+footer{text-align:center;padding:40px 22px 60px;color:var(--dim)}
+footer .leg{font-size:.76rem;opacity:.62;max-width:600px;margin:18px auto 0;line-height:1.6}
+a{color:var(--gold-soft)}
+.centro{text-align:center}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="flor" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+      <g stroke="#e4b268" stroke-width="1.8" fill="rgba(228,178,104,.12)">
+        <ellipse cx="50" cy="26" rx="13" ry="22"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(72 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(144 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(216 50 50)"/>
+        <ellipse cx="50" cy="26" rx="13" ry="22" transform="rotate(288 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="6" fill="#e4b268" opacity=".85"/>
+    </svg>
+    <div class="marca">Ho'oponopono Harmonia</div>
+    <div class="rule"></div>
+    <h1>3 Dias<br><em>de Limpeza</em></h1>
+    <p>Três práticas completas, iguais às dos programas pagos. Sem cartão, sem compromisso.</p>
+  </div>
+</header>
+
+<section id="gratis" style="border:none">
+  <div class="wrap centro">
+    <h2>Comece sem pagar nada</h2>
+    <p class="dim">Três práticas completas, iguais às dos programas pagos, em três áreas diferentes: o que você diz a si mesmo quando erra, a conta que você evita olhar, e a pessoa em quem você ainda pensa.</p>
+    <p class="dim">Faça, sinta, e decida depois. Não pedimos cartão.</p>
+
+    <form class="form" id="f-gratis" novalidate>
+      <label for="g-nome">Como você quer ser chamado</label>
+      <input id="g-nome" name="nome" type="text" autocomplete="given-name" placeholder="Seu primeiro nome">
+
+      <label for="g-email">Seu e-mail</label>
+      <input id="g-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+
+      <div class="oculto" aria-hidden="true">
+        <label for="g-apelido">Deixe este campo vazio</label>
+        <input id="g-apelido" name="apelido" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button class="btn" type="submit" id="g-enviar">Quero as 3 práticas</button>
+      <div class="recado" id="g-recado" role="status" aria-live="polite"></div>
+    </form>
+
+    <p class="dim" style="font-size:.86rem;margin-top:18px">Você recebe um e-mail com o link para criar a sua senha. Nada de cobrança, e dá para sair da lista quando quiser.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap centro">
+    <h2>Depois dos três dias</h2>
+    <p class="dim">Se fizer sentido para você, existem dois caminhos. O <strong style="color:var(--text);font-weight:400">Dinheiro em Harmonia</strong>, uma jornada de 21 dias sobre a sua relação com o dinheiro, e o <strong style="color:var(--text);font-weight:400">365 Limpezas</strong>, uma prática por dia durante o ano inteiro.</p>
+    <p class="dim" style="margin-top:14px">Os dois aparecem dentro do aplicativo quando você entrar. Nada é cobrado sem você escolher.</p>
+    <a class="btn" href="/">Conhecer os programas</a>
+  </div>
+</section>
+
+<footer>
+  <div class="marca">Ho'oponopono Harmonia</div>
+  <p class="dim" style="margin-top:10px">
+    <a href="https://instagram.com/hooponopono.harmonia">@hooponopono.harmonia</a>
+  </p>
+  <p class="leg">
+    Programa de autoconhecimento e desenvolvimento pessoal, inspirado na prática havaiana do ho'oponopono conforme sistematizada por Morrnah Nalamaku Simeona. Não constitui tratamento médico ou psicológico, não substitui acompanhamento profissional e não promete resultados financeiros.
+  </p>
+</footer>
+
+<script>
+(function(){
+  var f = document.getElementById('f-gratis');
+  if (!f) return;
+  var botao = document.getElementById('g-enviar');
+  var recado = document.getElementById('g-recado');
+
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var email = document.getElementById('g-email').value.trim();
+    var nome  = document.getElementById('g-nome').value.trim();
+    var apelido = document.getElementById('g-apelido').value.trim();
+
+    recado.className = 'recado';
+    recado.textContent = '';
+
+    if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email)){
+      recado.className = 'recado erro';
+      recado.textContent = 'Confira o endereço de e-mail.';
+      return;
+    }
+
+    botao.disabled = true;
+    botao.textContent = 'Enviando...';
+
+    fetch('https://chqbfwsllestvsifttps.supabase.co/functions/v1/cadastro-gratis', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, nome: nome, apelido: apelido })
+    })
+    .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, corpo: j }; }); })
+    .then(function(res){
+      if (res.ok && res.corpo && res.corpo.ok){
+        f.querySelectorAll('input, button').forEach(function(c){ c.disabled = true; });
+        recado.className = 'recado ok';
+        recado.textContent = 'Pronto. Se o endereço estiver correto, o acesso chega por e-mail em instantes. Olhe também o spam.';
+        botao.textContent = 'Enviado';
+      } else {
+        recado.className = 'recado erro';
+        recado.textContent = (res.corpo && res.corpo.error) ? res.corpo.error : 'Não consegui concluir agora. Tente de novo em instantes.';
+        botao.disabled = false;
+        botao.textContent = 'Quero as 3 práticas';
+      }
+    })
+    .catch(function(){
+      recado.className = 'recado erro';
+      recado.textContent = 'Não consegui falar com o servidor. Verifique a conexão e tente de novo.';
+      botao.disabled = false;
+      botao.textContent = 'Quero as 3 práticas';
+    });
+  });
+})();
+</script>
+</body>
+</html>
