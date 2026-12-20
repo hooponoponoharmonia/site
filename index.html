@@ -30,14 +30,16 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.18
 .wrap{max-width:720px;margin:0 auto;padding:0 22px}
 section{padding:62px 0;border-bottom:1px solid rgba(255,255,255,.06)}
 section:last-of-type{border:none}
-section:nth-of-type(even){background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
+section.alt{background:var(--bg2);border-bottom-color:rgba(255,255,255,.04)}
 
 /* faixas de imagem entre as secoes */
-.faixa{position:relative;height:clamp(170px,30vw,300px);overflow:hidden;background:var(--bg2)}
+.faixa{--cima:var(--bg2);--baixo:var(--bg);position:relative;height:clamp(170px,30vw,300px);overflow:hidden;background:var(--bg2)}
+.faixa.inv{--cima:var(--bg);--baixo:var(--bg2)}
 .faixa img{width:100%;height:100%;object-fit:cover;display:block}
 .faixa:after{
   content:'';position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,var(--bg2) 0%,rgba(36,24,69,0) 32%,rgba(26,16,51,0) 64%,var(--bg) 100%);
+  background:linear-gradient(180deg,var(--cima),transparent 34%),
+             linear-gradient(0deg,var(--baixo),transparent 36%);
 }
 
 /* hero */
@@ -84,10 +86,18 @@ p+p{margin-top:14px}
 .plano .obs{color:var(--dim);font-size:.9rem;margin-top:8px;min-height:44px}
 .selo{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:4px 13px;font-size:.78rem;margin-bottom:10px}
 
-/* outro produto */
-.outro{margin-top:30px;border-top:1px solid rgba(255,255,255,.08);padding-top:28px}
-.outro h3{font-size:1.45rem;color:var(--gold-soft);margin-bottom:12px}
-.outro strong{color:var(--text);font-weight:400}
+/* 21 dias */
+.capa21{width:100%;border-radius:20px;display:block;border:1px solid var(--line);margin-bottom:26px}
+.selo-prod{display:inline-block;background:rgba(228,178,104,.14);color:var(--gold-soft);border-radius:999px;padding:5px 15px;font-size:.8rem;margin-bottom:12px;letter-spacing:.04em;text-transform:uppercase}
+.itens{list-style:none;margin:24px 0 0;display:grid;gap:11px}
+.itens li{position:relative;padding-left:30px;color:var(--dim);font-size:.99rem}
+.itens li:before{content:'';position:absolute;left:4px;top:.62em;width:9px;height:9px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(228,178,104,.14)}
+.itens li b{color:var(--text);font-weight:400}
+.preco21{margin-top:28px;background:var(--card);border:1px solid var(--gold);box-shadow:0 0 0 1px rgba(228,178,104,.22);
+  border-radius:20px;padding:26px 24px;text-align:center}
+.preco21 .valor{font-family:'Cormorant Garamond',serif;font-size:2.9rem;color:#fff;line-height:1}
+.preco21 .obs{color:var(--dim);font-size:.92rem;margin-top:8px}
 
 /* garantia */
 .garantia{background:linear-gradient(160deg,#2f1f59,#241845);border:1px solid var(--line);border-radius:20px;padding:28px 26px;text-align:center}
@@ -101,7 +111,7 @@ summary:before{content:'+';color:var(--gold);margin-right:11px}
 details[open] summary:before{content:'–'}
 details p{color:var(--dim);font-size:.96rem;margin-top:10px;padding-left:24px}
 
-footer{text-align:center;padding:40px 22px 60px;color:var(--dim)}
+footer{text-align:center;padding:40px 22px 60px;color:var(--dim);background:var(--bg2)}
 footer .leg{font-size:.76rem;opacity:.62;max-width:600px;margin:18px auto 0;line-height:1.6}
 a{color:var(--gold-soft)}
 .centro{text-align:center}
@@ -139,7 +149,7 @@ a{color:var(--gold-soft)}
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <h2>Como é o seu dia</h2>
     <p class="dim">Todos os dias, à meia-noite e um minuto, uma nova limpeza aparece para você. São cerca de dez minutos, em três partes:</p>
@@ -169,7 +179,7 @@ a{color:var(--gold-soft)}
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <h2>Onde você pratica</h2>
     <p class="dim">Num aplicativo próprio, que abre direto no navegador do celular ou do computador. Se quiser, você o instala na tela inicial com um toque, sem passar por loja de aplicativos, e ele abre em tela cheia como qualquer outro app.</p>
@@ -198,11 +208,30 @@ a{color:var(--gold-soft)}
       </div>
     </div>
 
-    <div class="outro">
-      <h3>Se um ano ainda parece muito</h3>
-      <p class="dim">Existe um caminho mais curto, sobre um tema só. O <strong>21 Dias de Prosperidade</strong> trabalha a sua relação com o dinheiro durante três semanas: as crenças que vieram de casa, as experiências que viraram regra, e o que é preciso para aprender a receber. Traz ainda seis práticas extras para situações específicas, como dívida, herança e dinheiro no casal.</p>
-      <p class="dim">Pagamento único de <strong>R$ 37</strong>, com acesso por doze meses. É o mesmo aplicativo, e se depois você quiser o ano inteiro, os dois convivem na mesma conta.</p>
-      <a class="btn-2" href="https://pay.hotmart.com/C109074779H">Conhecer o 21 Dias</a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <img class="capa21" src="21dias.webp" alt="21 Dias de Prosperidade" loading="lazy" width="1200" height="655">
+    <span class="selo-prod">Programa completo</span>
+    <h2>21 Dias de Prosperidade</h2>
+    <p class="dim">A sua relação com o dinheiro não começou com você. Ela foi formada em frases que você ouviu em casa, em cenas que viu sem entender, em períodos de aperto que ninguém explicou para a criança que você era.</p>
+    <p class="dim">Essas memórias continuam ativas. Elas aparecem na hora de cobrar pelo seu trabalho, de olhar o extrato, de aceitar algo bom, de pedir mais. Durante três semanas, uma por dia, o programa limpa essas memórias com a prática do Ho'oponopono.</p>
+
+    <ul class="itens">
+      <li><b>Semana 1, as raízes.</b> As crenças sobre dinheiro que vieram de fora e você passou a repetir como suas.</li>
+      <li><b>Semana 2, as experiências.</b> O que de fato aconteceu com você, ou que você viu de perto, e virou regra.</li>
+      <li><b>Semana 3, o novo canal.</b> Aprender a receber, cobrar o que vale, lidar com a culpa de ganhar mais que os seus.</li>
+      <li><b>Seis limpezas especiais</b> para situações específicas: dívida e vergonha, dinheiro no casal, herança e inventário, sociedade desfeita, dinheiro emprestado, desemprego agora.</li>
+      <li><b>Dez minutos por dia.</b> Cada prática tem a memória que está sendo limpa, a limpeza guiada com as quatro frases, e uma frase final de fortalecimento.</li>
+      <li><b>Acesso por doze meses</b> no mesmo aplicativo, no celular ou no computador, no seu ritmo.</li>
+    </ul>
+
+    <div class="preco21">
+      <div class="valor">R$ 37</div>
+      <div class="obs">Pagamento único, ou em até 4x no cartão. Acesso por 12 meses, com 7 dias de garantia.</div>
+      <a class="btn" style="margin-top:16px" href="https://pay.hotmart.com/C109074779H">Quero o 21 Dias</a>
     </div>
   </div>
 </section>
@@ -216,9 +245,9 @@ a{color:var(--gold-soft)}
   </div>
 </section>
 
-<div class="faixa"><img src="lago.webp" alt="" loading="lazy" width="1200" height="675"></div>
+<div class="faixa inv"><img src="lago.webp" alt="" loading="lazy" width="1200" height="675"></div>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <h2>Perguntas</h2>
 
@@ -234,14 +263,23 @@ a{color:var(--gold-soft)}
     <details><summary>E se eu perder um dia?</summary>
       <p>Nada acontece. Não existe sequência para manter nem nada para marcar. No dia seguinte você abre e faz a limpeza daquele dia.</p></details>
 
-    <details><summary>Quando começo, começo pelo dia 1?</summary>
-      <p>Você entra no dia do ano em que estamos. O programa é contínuo, não tem início nem fim fixos, e cada limpeza se sustenta sozinha.</p></details>
+    <details><summary>No 365, quando começo, começo pelo dia 1?</summary>
+      <p>Você entra no dia do ano em que estamos. O programa é contínuo, não tem início nem fim fixos, e cada limpeza se sustenta sozinha. Já o 21 Dias começa no dia 1 e segue na sua velocidade.</p></details>
+
+    <details><summary>Por quanto tempo tenho acesso ao 21 Dias?</summary>
+      <p>Doze meses a partir da compra. É pagamento único, não existe renovação nem cobrança automática depois. Dentro desse período você pode refazer o programa quantas vezes quiser, e as seis limpezas especiais ficam disponíveis o tempo todo.</p></details>
+
+    <details><summary>Preciso fazer um dia por dia no 21 Dias?</summary>
+      <p>É o ritmo sugerido, porque cada prática precisa de um tempo para assentar. Mas não existe trava: se você parar e voltar depois de uma semana, continua de onde estava.</p></details>
+
+    <details><summary>Posso ter os dois programas ao mesmo tempo?</summary>
+      <p>Pode, e eles convivem na mesma conta, com o mesmo e-mail e a mesma senha. Ao entrar você escolhe qual quer abrir.</p></details>
 
     <details><summary>Isso substitui terapia ou tratamento médico?</summary>
       <p>Não, e não se propõe a isso. É uma prática de autoconhecimento e desenvolvimento pessoal, que convive bem com acompanhamento profissional, mas não toma o lugar dele.</p></details>
 
-    <details><summary>Como cancelo a assinatura?</summary>
-      <p>Pela própria Hotmart, em qualquer momento, sem precisar falar com ninguém. O acesso segue até o fim do período já pago.</p></details>
+    <details><summary>Como cancelo a assinatura do 365?</summary>
+      <p>Pela própria Hotmart, em qualquer momento, sem precisar falar com ninguém. O acesso segue até o fim do período já pago. O 21 Dias não precisa de cancelamento, porque não é assinatura.</p></details>
   </div>
 </section>
 
